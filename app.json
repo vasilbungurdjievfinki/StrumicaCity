@@ -19,7 +19,7 @@
       "edgeToEdgeEnabled": true,
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyB4cybWLS2EyJKr-HXYRkW2vWUBTbCYDMw"
+          "apiKey": ""
         }
       },
       "package": "com.anonymous.diplomskiTrud"

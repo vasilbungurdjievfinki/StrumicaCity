@@ -18,18 +18,18 @@ The application is built as a mobile frontend using **React Native (Expo)** and 
 ## Screenshots
 
 ### Home & Login
-![Home Screen](screenshots/home.png)
-![Login Screen](screenshots/login.png)
+<img src="screenshots/home.png" width="300">
+<img src="screenshots/login.png" width="300">
 
 ### Viewing Problems
-![View Problems](screenshots/view-problems.png)
+<img src="screenshots/view-problems.png" width="300">
 
 ### Reporting a Problem
-![Report Problem](screenshots/report-problem.png)
+<img src="screenshots/report-problem.png" width="300">
 
 ### Authority Management
-![Authority Dashboard](screenshots/authority-dashboard.png)
-![Problem Resolution](screenshots/problem-fixed.png)
+<img src="screenshots/authority-dashboard.png" width="300">
+<img src="screenshots/problem-fixed.png" width="300">
 
 ---
 

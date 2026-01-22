@@ -2,7 +2,7 @@
 
 StrumicaCity is a mobile application that allows citizens to report municipal problems and enables authorities to review, manage, and resolve reported issues.
 
-The application is built as a mobile frontend using **React Native (Expo)** and communicates with a private REST API backend.
+The application is built as a mobile frontend using **React Native (Expo)** and communicates with a Laravel REST API backend.
 
 ---
 
